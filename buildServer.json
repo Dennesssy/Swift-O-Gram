@@ -1,0 +1,19 @@
+{
+	"name": "xcode build server",
+	"version": "0.2",
+	"bspVersion": "2.0",
+	"languages": [
+		"c",
+		"cpp",
+		"objective-c",
+		"objective-cpp",
+		"swift"
+	],
+	"argv": [
+		"/opt/homebrew/bin/xcode-build-server"
+	],
+	"workspace": "/Users/denn/Development/Projects/Instagram/SwiftUI/Swift-O-Gram/Swift-O-Gram.xcodeproj/project.xcworkspace",
+	"build_root": "/Users/denn/Library/Developer/Xcode/DerivedData/Swift-O-Gram-gazsjiqbikjidiczvebpifrzbonn",
+	"scheme": "Swift-O-Gram",
+	"kind": "xcode"
+}

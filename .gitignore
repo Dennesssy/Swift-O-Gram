@@ -1,0 +1,8 @@
+.aider*
+.env
+build*.out
+build/
+DerivedData/
+*.xcuserdatad/
+*.xcuserstate
+Swift-O-Gram.xcodeproj/project.xcworkspace/xcuserdata/
